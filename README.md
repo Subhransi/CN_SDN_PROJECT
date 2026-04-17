@@ -150,31 +150,28 @@ priority=0 actions=CONTROLLER:65535
 ## Proof of Execution (Screenshots)
 
 ### 1. Mininet Topology Started
-![Topology Start](screenshots/01_mininet_topology_start.png)
+![Topology Start](screenshots/image1.png)
 
 ### 2. Allowed Ping – h1 ↔ h2 (0% packet loss)
-![Allowed Ping](screenshots/02_allowed_ping_h1_h2.png)
+![Allowed Ping](screenshots/image2.png)
 
-### 3. Blocked Ping – h3 & h4 (100% packet loss)
-![Blocked Ping](screenshots/03_blocked_ping_h3_h4.png)
+### 3. Blocked Ping – Full Output
+![Blocked Full](screenshots/image3.png)
 
-### 4. Blocked Ping – Full Output
-![Blocked Full](screenshots/04_blocked_ping_100_loss.png)
+### 4. Flow Table – DROP rules installed
+![Flow Table](screenshots/image4.png)
 
-### 5. Flow Table – DROP rules installed
-![Flow Table](screenshots/05_flow_table_dump.png)
+### 5. iperf – Bandwidth Test (h1 server, h2 client)
+![iperf](screenshots/image5.png)
 
-### 6. iperf – Bandwidth Test (h1 server, h2 client)
-![iperf](screenshots/07_iperf_full_bandwidth.png)
+### 6. Wireshark Capture on s1-eth1
+![Wireshark](screenshots/image6.png)
 
-### 7. Wireshark Capture on s1-eth1
-![Wireshark](screenshots/08_wireshark_capture.png)
+### 7. Ryu Controller Logs – ALLOWED & BLOCKED events
+![Ryu Logs](screenshots/image7.png)
 
-### 8. Ryu Controller Logs – ALLOWED & BLOCKED events
-![Ryu Logs](screenshots/09_ryu_controller_logs.png)
-
-### 9. Regression Test – Policy Consistency
-![Regression](screenshots/10_regression_test.png)
+### 8. Regression Test – Policy Consistency
+![Regression](screenshots/image8.png)
 
 ---
 
